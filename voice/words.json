@@ -1,0 +1,1107 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.174
+ },
+ {
+  "word": "tiny",
+  "start": 0.214,
+  "end": 0.432
+ },
+ {
+  "word": "monkeys",
+  "start": 0.472,
+  "end": 0.821
+ },
+ {
+  "word": "rode",
+  "start": 0.861,
+  "end": 1.079
+ },
+ {
+  "word": "a",
+  "start": 1.119,
+  "end": 1.206
+ },
+ {
+  "word": "missile",
+  "start": 1.246,
+  "end": 1.595
+ },
+ {
+  "word": "into",
+  "start": 1.635,
+  "end": 1.853
+ },
+ {
+  "word": "space,",
+  "start": 1.893,
+  "end": 2.198
+ },
+ {
+  "word": "and",
+  "start": 2.238,
+  "end": 2.412
+ },
+ {
+  "word": "came",
+  "start": 2.452,
+  "end": 2.67
+ },
+ {
+  "word": "back",
+  "start": 2.71,
+  "end": 2.928
+ },
+ {
+  "word": "alive",
+  "start": 2.968,
+  "end": 3.23
+ },
+ {
+  "word": "when",
+  "start": 3.27,
+  "end": 3.488
+ },
+ {
+  "word": "no",
+  "start": 3.528,
+  "end": 3.658
+ },
+ {
+  "word": "primate",
+  "start": 3.698,
+  "end": 4.047
+ },
+ {
+  "word": "before",
+  "start": 4.087,
+  "end": 4.392
+ },
+ {
+  "word": "them",
+  "start": 4.432,
+  "end": 4.65
+ },
+ {
+  "word": "had.",
+  "start": 4.69,
+  "end": 4.908
+ },
+ {
+  "word": "On",
+  "start": 4.908,
+  "end": 5.039
+ },
+ {
+  "word": "May",
+  "start": 5.079,
+  "end": 5.254
+ },
+ {
+  "word": "twenty-eighth,",
+  "start": 5.294,
+  "end": 5.948
+ },
+ {
+  "word": "nineteen",
+  "start": 5.988,
+  "end": 6.381
+ },
+ {
+  "word": "fifty-nine,",
+  "start": 6.421,
+  "end": 6.944
+ },
+ {
+  "word": "Cape",
+  "start": 6.984,
+  "end": 7.203
+ },
+ {
+  "word": "Canaveral",
+  "start": 7.243,
+  "end": 7.679
+ },
+ {
+  "word": "prepared",
+  "start": 7.719,
+  "end": 8.112
+ },
+ {
+  "word": "a",
+  "start": 8.152,
+  "end": 8.239
+ },
+ {
+  "word": "Jupiter",
+  "start": 8.279,
+  "end": 8.628
+ },
+ {
+  "word": "missile",
+  "start": 8.668,
+  "end": 9.017
+ },
+ {
+  "word": "for",
+  "start": 9.057,
+  "end": 9.232
+ },
+ {
+  "word": "a",
+  "start": 9.272,
+  "end": 9.359
+ },
+ {
+  "word": "very",
+  "start": 9.399,
+  "end": 9.617
+ },
+ {
+  "word": "unusual",
+  "start": 9.657,
+  "end": 10.006
+ },
+ {
+  "word": "crew.",
+  "start": 10.046,
+  "end": 10.308
+ },
+ {
+  "word": "Able",
+  "start": 10.308,
+  "end": 10.569
+ },
+ {
+  "word": "was",
+  "start": 10.609,
+  "end": 10.817
+ },
+ {
+  "word": "a",
+  "start": 10.857,
+  "end": 10.961
+ },
+ {
+  "word": "seven-pound",
+  "start": 11.001,
+  "end": 11.627
+ },
+ {
+  "word": "rhesus",
+  "start": 11.667,
+  "end": 12.031
+ },
+ {
+  "word": "monkey",
+  "start": 12.071,
+  "end": 12.436
+ },
+ {
+  "word": "from",
+  "start": 12.476,
+  "end": 12.737
+ },
+ {
+  "word": "Kansas.",
+  "start": 12.777,
+  "end": 13.194
+ },
+ {
+  "word": "Baker",
+  "start": 13.194,
+  "end": 13.452
+ },
+ {
+  "word": "was",
+  "start": 13.492,
+  "end": 13.665
+ },
+ {
+  "word": "a",
+  "start": 13.705,
+  "end": 13.791
+ },
+ {
+  "word": "one-pound",
+  "start": 13.831,
+  "end": 14.262
+ },
+ {
+  "word": "squirrel",
+  "start": 14.302,
+  "end": 14.691
+ },
+ {
+  "word": "monkey",
+  "start": 14.731,
+  "end": 15.033
+ },
+ {
+  "word": "from",
+  "start": 15.073,
+  "end": 15.288
+ },
+ {
+  "word": "Peru.",
+  "start": 15.328,
+  "end": 15.587
+ },
+ {
+  "word": "Each",
+  "start": 15.587,
+  "end": 15.776
+ },
+ {
+  "word": "rode",
+  "start": 15.816,
+  "end": 16.005
+ },
+ {
+  "word": "in",
+  "start": 16.045,
+  "end": 16.158
+ },
+ {
+  "word": "her",
+  "start": 16.198,
+  "end": 16.349
+ },
+ {
+  "word": "own",
+  "start": 16.389,
+  "end": 16.54
+ },
+ {
+  "word": "capsule",
+  "start": 16.58,
+  "end": 16.882
+ },
+ {
+  "word": "inside",
+  "start": 16.922,
+  "end": 17.187
+ },
+ {
+  "word": "the",
+  "start": 17.227,
+  "end": 17.378
+ },
+ {
+  "word": "nose",
+  "start": 17.418,
+  "end": 17.607
+ },
+ {
+  "word": "cone,",
+  "start": 17.647,
+  "end": 17.873
+ },
+ {
+  "word": "with",
+  "start": 17.913,
+  "end": 18.102
+ },
+ {
+  "word": "sensors",
+  "start": 18.142,
+  "end": 18.444
+ },
+ {
+  "word": "watching",
+  "start": 18.484,
+  "end": 18.824
+ },
+ {
+  "word": "heartbeat,",
+  "start": 18.864,
+  "end": 19.28
+ },
+ {
+  "word": "temperature,",
+  "start": 19.32,
+  "end": 19.811
+ },
+ {
+  "word": "and",
+  "start": 19.851,
+  "end": 20.002
+ },
+ {
+  "word": "every",
+  "start": 20.042,
+  "end": 20.269
+ },
+ {
+  "word": "reaction.",
+  "start": 20.309,
+  "end": 20.686
+ },
+ {
+  "word": "Earlier",
+  "start": 20.686,
+  "end": 20.997
+ },
+ {
+  "word": "monkey",
+  "start": 21.037,
+  "end": 21.309
+ },
+ {
+  "word": "flights",
+  "start": 21.349,
+  "end": 21.66
+ },
+ {
+  "word": "had",
+  "start": 21.7,
+  "end": 21.855
+ },
+ {
+  "word": "ended",
+  "start": 21.895,
+  "end": 22.128
+ },
+ {
+  "word": "in",
+  "start": 22.168,
+  "end": 22.285
+ },
+ {
+  "word": "death,",
+  "start": 22.325,
+  "end": 22.597
+ },
+ {
+  "word": "so",
+  "start": 22.637,
+  "end": 22.754
+ },
+ {
+  "word": "survival,",
+  "start": 22.794,
+  "end": 23.182
+ },
+ {
+  "word": "not",
+  "start": 23.222,
+  "end": 23.377
+ },
+ {
+  "word": "just",
+  "start": 23.417,
+  "end": 23.612
+ },
+ {
+  "word": "altitude,",
+  "start": 23.652,
+  "end": 24.04
+ },
+ {
+  "word": "was",
+  "start": 24.08,
+  "end": 24.236
+ },
+ {
+  "word": "the",
+  "start": 24.276,
+  "end": 24.431
+ },
+ {
+  "word": "real",
+  "start": 24.471,
+  "end": 24.665
+ },
+ {
+  "word": "test.",
+  "start": 24.705,
+  "end": 24.938
+ },
+ {
+  "word": "Before",
+  "start": 24.938,
+  "end": 25.24
+ },
+ {
+  "word": "dawn,",
+  "start": 25.28,
+  "end": 25.538
+ },
+ {
+  "word": "Jupiter",
+  "start": 25.578,
+  "end": 25.922
+ },
+ {
+  "word": "roared",
+  "start": 25.962,
+  "end": 26.263
+ },
+ {
+  "word": "upward,",
+  "start": 26.303,
+  "end": 26.647
+ },
+ {
+  "word": "racing",
+  "start": 26.687,
+  "end": 26.988
+ },
+ {
+  "word": "to",
+  "start": 27.028,
+  "end": 27.157
+ },
+ {
+  "word": "ten",
+  "start": 27.197,
+  "end": 27.369
+ },
+ {
+  "word": "thousand",
+  "start": 27.409,
+  "end": 27.797
+ },
+ {
+  "word": "miles",
+  "start": 27.837,
+  "end": 28.095
+ },
+ {
+  "word": "an",
+  "start": 28.135,
+  "end": 28.264
+ },
+ {
+  "word": "hour.",
+  "start": 28.304,
+  "end": 28.562
+ },
+ {
+  "word": "They",
+  "start": 28.562,
+  "end": 28.741
+ },
+ {
+  "word": "climbed",
+  "start": 28.781,
+  "end": 29.067
+ },
+ {
+  "word": "three",
+  "start": 29.107,
+  "end": 29.322
+ },
+ {
+  "word": "hundred",
+  "start": 29.362,
+  "end": 29.649
+ },
+ {
+  "word": "and",
+  "start": 29.689,
+  "end": 29.832
+ },
+ {
+  "word": "sixty",
+  "start": 29.872,
+  "end": 30.087
+ },
+ {
+  "word": "miles",
+  "start": 30.127,
+  "end": 30.342
+ },
+ {
+  "word": "high,",
+  "start": 30.382,
+  "end": 30.596
+ },
+ {
+  "word": "then",
+  "start": 30.636,
+  "end": 30.816
+ },
+ {
+  "word": "floated",
+  "start": 30.856,
+  "end": 31.142
+ },
+ {
+  "word": "weightless",
+  "start": 31.182,
+  "end": 31.576
+ },
+ {
+  "word": "for",
+  "start": 31.616,
+  "end": 31.759
+ },
+ {
+  "word": "nine",
+  "start": 31.799,
+  "end": 31.978
+ },
+ {
+  "word": "whole",
+  "start": 32.018,
+  "end": 32.233
+ },
+ {
+  "word": "minutes.",
+  "start": 32.273,
+  "end": 32.595
+ },
+ {
+  "word": "Think",
+  "start": 32.595,
+  "end": 32.868
+ },
+ {
+  "word": "of",
+  "start": 32.908,
+  "end": 33.044
+ },
+ {
+  "word": "a",
+  "start": 33.084,
+  "end": 33.175
+ },
+ {
+  "word": "ball",
+  "start": 33.215,
+  "end": 33.443
+ },
+ {
+  "word": "tossed",
+  "start": 33.483,
+  "end": 33.801
+ },
+ {
+  "word": "over",
+  "start": 33.841,
+  "end": 34.068
+ },
+ {
+  "word": "a",
+  "start": 34.108,
+  "end": 34.199
+ },
+ {
+  "word": "giant",
+  "start": 34.239,
+  "end": 34.512
+ },
+ {
+  "word": "hill.",
+  "start": 34.552,
+  "end": 34.825
+ },
+ {
+  "word": "Capsule",
+  "start": 34.825,
+  "end": 35.165
+ },
+ {
+  "word": "and",
+  "start": 35.205,
+  "end": 35.376
+ },
+ {
+  "word": "monkeys",
+  "start": 35.416,
+  "end": 35.756
+ },
+ {
+  "word": "fell",
+  "start": 35.796,
+  "end": 36.009
+ },
+ {
+  "word": "together,",
+  "start": 36.049,
+  "end": 36.475
+ },
+ {
+  "word": "so",
+  "start": 36.515,
+  "end": 36.643
+ },
+ {
+  "word": "gravity",
+  "start": 36.683,
+  "end": 37.024
+ },
+ {
+  "word": "seemed",
+  "start": 37.064,
+  "end": 37.362
+ },
+ {
+  "word": "switched",
+  "start": 37.402,
+  "end": 37.785
+ },
+ {
+  "word": "off.",
+  "start": 37.825,
+  "end": 38.038
+ },
+ {
+  "word": "Then",
+  "start": 38.038,
+  "end": 38.203
+ },
+ {
+  "word": "Earth",
+  "start": 38.243,
+  "end": 38.44
+ },
+ {
+  "word": "pulled",
+  "start": 38.48,
+  "end": 38.711
+ },
+ {
+  "word": "them",
+  "start": 38.751,
+  "end": 38.915
+ },
+ {
+  "word": "back,",
+  "start": 38.955,
+  "end": 39.153
+ },
+ {
+  "word": "pressing",
+  "start": 39.193,
+  "end": 39.489
+ },
+ {
+  "word": "them",
+  "start": 39.529,
+  "end": 39.694
+ },
+ {
+  "word": "down",
+  "start": 39.734,
+  "end": 39.899
+ },
+ {
+  "word": "with",
+  "start": 39.939,
+  "end": 40.103
+ },
+ {
+  "word": "thirty-eight",
+  "start": 40.143,
+  "end": 40.571
+ },
+ {
+  "word": "times",
+  "start": 40.611,
+  "end": 40.809
+ },
+ {
+  "word": "normal",
+  "start": 40.849,
+  "end": 41.079
+ },
+ {
+  "word": "gravity.",
+  "start": 41.119,
+  "end": 41.416
+ },
+ {
+  "word": "Luckily,",
+  "start": 41.416,
+  "end": 41.761
+ },
+ {
+  "word": "they",
+  "start": 41.801,
+  "end": 41.992
+ },
+ {
+  "word": "splashed",
+  "start": 42.032,
+  "end": 42.377
+ },
+ {
+  "word": "down",
+  "start": 42.417,
+  "end": 42.609
+ },
+ {
+  "word": "alive,",
+  "start": 42.649,
+  "end": 42.918
+ },
+ {
+  "word": "seventeen",
+  "start": 42.958,
+  "end": 43.341
+ },
+ {
+  "word": "hundred",
+  "start": 43.381,
+  "end": 43.688
+ },
+ {
+  "word": "miles",
+  "start": 43.728,
+  "end": 43.958
+ },
+ {
+  "word": "away,",
+  "start": 43.998,
+  "end": 44.228
+ },
+ {
+  "word": "and",
+  "start": 44.268,
+  "end": 44.421
+ },
+ {
+  "word": "a",
+  "start": 44.461,
+  "end": 44.538
+ },
+ {
+  "word": "Navy",
+  "start": 44.578,
+  "end": 44.77
+ },
+ {
+  "word": "ship",
+  "start": 44.81,
+  "end": 45.001
+ },
+ {
+  "word": "recovered",
+  "start": 45.041,
+  "end": 45.425
+ },
+ {
+  "word": "them.",
+  "start": 45.465,
+  "end": 45.695
+ },
+ {
+  "word": "Unluckily,",
+  "start": 45.695,
+  "end": 46.218
+ },
+ {
+  "word": "Able",
+  "start": 46.258,
+  "end": 46.496
+ },
+ {
+  "word": "died",
+  "start": 46.536,
+  "end": 46.774
+ },
+ {
+  "word": "four",
+  "start": 46.814,
+  "end": 47.052
+ },
+ {
+  "word": "days",
+  "start": 47.092,
+  "end": 47.329
+ },
+ {
+  "word": "later,",
+  "start": 47.369,
+  "end": 47.702
+ },
+ {
+  "word": "under",
+  "start": 47.742,
+  "end": 48.028
+ },
+ {
+  "word": "anesthesia,",
+  "start": 48.068,
+  "end": 48.639
+ },
+ {
+  "word": "while",
+  "start": 48.679,
+  "end": 48.964
+ },
+ {
+  "word": "doctors",
+  "start": 49.004,
+  "end": 49.384
+ },
+ {
+  "word": "removed",
+  "start": 49.424,
+  "end": 49.805
+ },
+ {
+  "word": "an",
+  "start": 49.845,
+  "end": 49.988
+ },
+ {
+  "word": "infected",
+  "start": 50.028,
+  "end": 50.456
+ },
+ {
+  "word": "sensor.",
+  "start": 50.496,
+  "end": 50.876
+ },
+ {
+  "word": "Baker",
+  "start": 50.876,
+  "end": 51.093
+ },
+ {
+  "word": "lived",
+  "start": 51.133,
+  "end": 51.351
+ },
+ {
+  "word": "twenty-five",
+  "start": 51.391,
+  "end": 51.825
+ },
+ {
+  "word": "more",
+  "start": 51.865,
+  "end": 52.046
+ },
+ {
+  "word": "years",
+  "start": 52.086,
+  "end": 52.303
+ },
+ {
+  "word": "in",
+  "start": 52.343,
+  "end": 52.452
+ },
+ {
+  "word": "Huntsville,",
+  "start": 52.492,
+  "end": 52.926
+ },
+ {
+  "word": "receiving",
+  "start": 52.966,
+  "end": 53.328
+ },
+ {
+  "word": "letters",
+  "start": 53.368,
+  "end": 53.658
+ },
+ {
+  "word": "from",
+  "start": 53.698,
+  "end": 53.879
+ },
+ {
+  "word": "children",
+  "start": 53.919,
+  "end": 54.244
+ },
+ {
+  "word": "who",
+  "start": 54.284,
+  "end": 54.429
+ },
+ {
+  "word": "knew",
+  "start": 54.469,
+  "end": 54.65
+ },
+ {
+  "word": "her",
+  "start": 54.69,
+  "end": 54.835
+ },
+ {
+  "word": "story.",
+  "start": 54.875,
+  "end": 55.128
+ },
+ {
+  "word": "Their",
+  "start": 55.128,
+  "end": 55.362
+ },
+ {
+  "word": "flight",
+  "start": 55.402,
+  "end": 55.674
+ },
+ {
+  "word": "proved",
+  "start": 55.714,
+  "end": 55.986
+ },
+ {
+  "word": "a",
+  "start": 56.026,
+  "end": 56.104
+ },
+ {
+  "word": "living",
+  "start": 56.144,
+  "end": 56.416
+ },
+ {
+  "word": "body",
+  "start": 56.456,
+  "end": 56.65
+ },
+ {
+  "word": "could",
+  "start": 56.69,
+  "end": 56.923
+ },
+ {
+  "word": "survive",
+  "start": 56.963,
+  "end": 57.274
+ },
+ {
+  "word": "launch,",
+  "start": 57.314,
+  "end": 57.625
+ },
+ {
+  "word": "weightlessness,",
+  "start": 57.665,
+  "end": 58.287
+ },
+ {
+  "word": "and",
+  "start": 58.327,
+  "end": 58.483
+ },
+ {
+  "word": "return.",
+  "start": 58.523,
+  "end": 58.834
+ },
+ {
+  "word": "Two",
+  "start": 58.834,
+  "end": 59.001
+ },
+ {
+  "word": "years",
+  "start": 59.041,
+  "end": 59.292
+ },
+ {
+  "word": "later,",
+  "start": 59.332,
+  "end": 59.625
+ },
+ {
+  "word": "Alan",
+  "start": 59.665,
+  "end": 59.875
+ },
+ {
+  "word": "Shepard",
+  "start": 59.915,
+  "end": 60.249
+ },
+ {
+  "word": "followed.",
+  "start": 60.289,
+  "end": 60.708
+ },
+ {
+  "word": "So",
+  "start": 60.708,
+  "end": 60.845
+ },
+ {
+  "word": "America's",
+  "start": 60.885,
+  "end": 61.342
+ },
+ {
+  "word": "road",
+  "start": 61.382,
+  "end": 61.611
+ },
+ {
+  "word": "to",
+  "start": 61.651,
+  "end": 61.788
+ },
+ {
+  "word": "space",
+  "start": 61.828,
+  "end": 62.103
+ },
+ {
+  "word": "was",
+  "start": 62.143,
+  "end": 62.325
+ },
+ {
+  "word": "opened",
+  "start": 62.365,
+  "end": 62.686
+ },
+ {
+  "word": "by",
+  "start": 62.726,
+  "end": 62.863
+ },
+ {
+  "word": "two",
+  "start": 62.903,
+  "end": 63.086
+ },
+ {
+  "word": "heroes",
+  "start": 63.126,
+  "end": 63.446
+ },
+ {
+  "word": "weighing",
+  "start": 63.486,
+  "end": 63.897
+ },
+ {
+  "word": "eight",
+  "start": 63.937,
+  "end": 64.212
+ },
+ {
+  "word": "pounds",
+  "start": 64.252,
+  "end": 64.572
+ },
+ {
+  "word": "together,",
+  "start": 64.612,
+  "end": 65.069
+ },
+ {
+  "word": "with",
+  "start": 65.109,
+  "end": 65.338
+ },
+ {
+  "word": "tails.",
+  "start": 65.378,
+  "end": 65.698
+ }
+]

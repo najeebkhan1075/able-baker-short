@@ -1,0 +1,126 @@
+{
+ "full_duration": 65.697917,
+ "sentence_sum_raw": 71.21879200000001,
+ "scale": 0.9224800808191186,
+ "sentences": [
+  {
+   "sentence": "Two tiny monkeys rode a missile into space, and came back alive when no primate before them had.",
+   "start": 0.0,
+   "end": 4.908,
+   "duration": 4.908,
+   "words": 18
+  },
+  {
+   "sentence": "On May twenty-eighth, nineteen fifty-nine, Cape Canaveral prepared a Jupiter missile for a very unusual crew.",
+   "start": 4.908,
+   "end": 10.308,
+   "duration": 5.4,
+   "words": 16
+  },
+  {
+   "sentence": "Able was a seven-pound rhesus monkey from Kansas.",
+   "start": 10.308,
+   "end": 13.194,
+   "duration": 2.885,
+   "words": 8
+  },
+  {
+   "sentence": "Baker was a one-pound squirrel monkey from Peru.",
+   "start": 13.194,
+   "end": 15.587,
+   "duration": 2.393,
+   "words": 8
+  },
+  {
+   "sentence": "Each rode in her own capsule inside the nose cone, with sensors watching heartbeat, temperature, and every reaction.",
+   "start": 15.587,
+   "end": 20.686,
+   "duration": 5.099,
+   "words": 18
+  },
+  {
+   "sentence": "Earlier monkey flights had ended in death, so survival, not just altitude, was the real test.",
+   "start": 20.686,
+   "end": 24.938,
+   "duration": 4.252,
+   "words": 16
+  },
+  {
+   "sentence": "Before dawn, Jupiter roared upward, racing to ten thousand miles an hour.",
+   "start": 24.938,
+   "end": 28.562,
+   "duration": 3.623,
+   "words": 12
+  },
+  {
+   "sentence": "They climbed three hundred and sixty miles high, then floated weightless for nine whole minutes.",
+   "start": 28.562,
+   "end": 32.595,
+   "duration": 4.033,
+   "words": 15
+  },
+  {
+   "sentence": "Think of a ball tossed over a giant hill.",
+   "start": 32.595,
+   "end": 34.825,
+   "duration": 2.229,
+   "words": 9
+  },
+  {
+   "sentence": "Capsule and monkeys fell together, so gravity seemed switched off.",
+   "start": 34.825,
+   "end": 38.038,
+   "duration": 3.213,
+   "words": 10
+  },
+  {
+   "sentence": "Then Earth pulled them back, pressing them down with thirty-eight times normal gravity.",
+   "start": 38.038,
+   "end": 41.416,
+   "duration": 3.377,
+   "words": 13
+  },
+  {
+   "sentence": "Luckily, they splashed down alive, seventeen hundred miles away, and a Navy ship recovered them.",
+   "start": 41.416,
+   "end": 45.695,
+   "duration": 4.279,
+   "words": 15
+  },
+  {
+   "sentence": "Unluckily, Able died four days later, under anesthesia, while doctors removed an infected sensor.",
+   "start": 45.695,
+   "end": 50.876,
+   "duration": 5.181,
+   "words": 14
+  },
+  {
+   "sentence": "Baker lived twenty-five more years in Huntsville, receiving letters from children who knew her story.",
+   "start": 50.876,
+   "end": 55.128,
+   "duration": 4.252,
+   "words": 15
+  },
+  {
+   "sentence": "Their flight proved a living body could survive launch, weightlessness, and return.",
+   "start": 55.128,
+   "end": 58.834,
+   "duration": 3.705,
+   "words": 12
+  },
+  {
+   "sentence": "Two years later, Alan Shepard followed.",
+   "start": 58.834,
+   "end": 60.708,
+   "duration": 1.874,
+   "words": 6
+  },
+  {
+   "sentence": "So America's road to space was opened by two heroes weighing eight pounds together, with tails.",
+   "start": 60.708,
+   "end": 65.698,
+   "duration": 4.99,
+   "words": 16
+  }
+ ]
+}

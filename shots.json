@@ -1,0 +1,81 @@
+{
+ "duration_s": 65.698,
+ "flash": [
+  147,
+  151
+ ],
+ "fps": 30,
+ "note": "1 hook pad, 2 Cape Canaveral, 3 lab Able/Baker, 4 capsules sensors, 5 empty capsules memorial, 6 golden launch, 7 weightless Earth, 8 ball hill analogy, 9 38g gauge, 10 splashdown Navy, 11 empty cradle, 12 Huntsville letters, 13 proof Shepard, 14 golden heroes tails",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 147
+  },
+  {
+   "id": 2,
+   "a": 147,
+   "b": 309
+  },
+  {
+   "id": 3,
+   "a": 309,
+   "b": 468
+  },
+  {
+   "id": 4,
+   "a": 468,
+   "b": 621
+  },
+  {
+   "id": 5,
+   "a": 621,
+   "b": 748
+  },
+  {
+   "id": 6,
+   "a": 748,
+   "b": 857
+  },
+  {
+   "id": 7,
+   "a": 857,
+   "b": 978
+  },
+  {
+   "id": 8,
+   "a": 978,
+   "b": 1141
+  },
+  {
+   "id": 9,
+   "a": 1141,
+   "b": 1242
+  },
+  {
+   "id": 10,
+   "a": 1242,
+   "b": 1371
+  },
+  {
+   "id": 11,
+   "a": 1371,
+   "b": 1526
+  },
+  {
+   "id": 12,
+   "a": 1526,
+   "b": 1654
+  },
+  {
+   "id": 13,
+   "a": 1654,
+   "b": 1821
+  },
+  {
+   "id": 14,
+   "a": 1821,
+   "b": 1971
+  }
+ ]
+}
