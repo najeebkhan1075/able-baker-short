@@ -1,0 +1,126 @@
+name: Render Able and Baker (2K)
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    name: range ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { name: "00", start: "0", end: "98", range: "0-98" }
+          - { name: "01", start: "99", end: "197", range: "99-197" }
+          - { name: "02", start: "198", end: "296", range: "198-296" }
+          - { name: "03", start: "297", end: "395", range: "297-395" }
+          - { name: "04", start: "396", end: "494", range: "396-494" }
+          - { name: "05", start: "495", end: "593", range: "495-593" }
+          - { name: "06", start: "594", end: "692", range: "594-692" }
+          - { name: "07", start: "693", end: "791", range: "693-791" }
+          - { name: "08", start: "792", end: "890", range: "792-890" }
+          - { name: "09", start: "891", end: "989", range: "891-989" }
+          - { name: "10", start: "990", end: "1088", range: "990-1088" }
+          - { name: "11", start: "1089", end: "1187", range: "1089-1187" }
+          - { name: "12", start: "1188", end: "1286", range: "1188-1286" }
+          - { name: "13", start: "1287", end: "1385", range: "1287-1385" }
+          - { name: "14", start: "1386", end: "1484", range: "1386-1484" }
+          - { name: "15", start: "1485", end: "1583", range: "1485-1583" }
+          - { name: "16", start: "1584", end: "1682", range: "1584-1682" }
+          - { name: "17", start: "1683", end: "1781", range: "1683-1781" }
+          - { name: "18", start: "1782", end: "1880", range: "1782-1880" }
+          - { name: "19", start: "1881", end: "1970", range: "1881-1970" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Install Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npx remotion browser ensure
+          BIN=$(find ~/.cache/remotion -name chrome-headless-shell -type f 2>/dev/null | head -1 || true)
+          if [ -n "$BIN" ]; then echo "CHROME_BIN=$BIN" >> "$GITHUB_ENV"; echo "chrome: $BIN"; fi
+      - name: Render frames ${{ matrix.range }} (env mode)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - name: Upload frames backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/out/frames/
+          retention-days: 7
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Encode range to mp4
+        working-directory: remotion
+        env:
+          START: ${{ matrix.start }}
+          END: ${{ matrix.end }}
+        run: |
+          COUNT=$((END - START + 1))
+          ffmpeg -y -v error -framerate 30 -start_number "$START" -i out/frames/%05d.jpeg -frames:v "$COUNT" -c:v libx264 -crf 16 -pix_fmt yuv420p "range-${{ matrix.name }}.mp4"
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
+          echo "range ${{ matrix.range }} encoded, frames=$GOT"
+          test "$GOT" = "$COUNT"
+      - name: Upload range mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: range-${{ matrix.name }}
+          path: remotion/range-${{ matrix.name }}.mp4
+          retention-days: 7
+  stitch:
+    name: stitch + mux + QA
+    permissions:
+      contents: write
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Check the audio mix exists
+        run: |
+          test -f audio/mix.wav || { echo "ERROR: audio/mix.wav not built yet"; exit 1; }
+      - name: Download all range mp4s
+        uses: actions/download-artifact@v4
+        with:
+          pattern: range-*
+          merge-multiple: true
+          path: ranges
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Concatenate, mux audio, QA
+        run: |
+          python3 -m pip install -q numpy pillow
+          ls "$PWD"/ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -c copy silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k video.mp4
+          ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,width,height,r_frame_rate -show_entries format=duration,size -of default=nw=1 video.mp4
+          python3 remotion/scripts/short_qa.py video.mp4 out/able-baker/qa shots.json
+      - name: Upload final mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: able-baker-final
+          path: video.mp4
+          retention-days: 7
+      - name: Publish Release v1.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view v1.0 >/dev/null 2>&1 || gh release create v1.0 --title "Able and Baker" --notes "2K vertical cartoon short, 1971 frames, 1440x2560, 30 fps"
+          gh release upload v1.0 video.mp4 --clobber
